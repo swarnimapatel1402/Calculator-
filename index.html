@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CALC — Modern Calculator</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap" rel="stylesheet"/>
+</head>
+<body>
+  <div class="bg-grid"></div>
+
+  <div class="wrapper">
+    <header class="app-header">
+      <span class="logo">CALC</span>
+      <span class="tagline">// precision tool</span>
+    </header>
+
+    <div class="calculator" id="calculator">
+      <!-- Display -->
+      <div class="display">
+        <div class="display-expression" id="expression"></div>
+        <div class="display-result" id="result">0</div>
+        <div class="display-bar"></div>
+      </div>
+
+      <!-- Keypad -->
+      <div class="keypad">
+        <!-- Row 1 -->
+        <button class="key key-fn" data-action="clear" id="clearBtn">AC</button>
+        <button class="key key-fn" data-action="sign">+/−</button>
+        <button class="key key-fn" data-action="percent">%</button>
+        <button class="key key-op" data-action="operator" data-value="÷">÷</button>
+
+        <!-- Row 2 -->
+        <button class="key key-num" data-action="number" data-value="7">7</button>
+        <button class="key key-num" data-action="number" data-value="8">8</button>
+        <button class="key key-num" data-action="number" data-value="9">9</button>
+        <button class="key key-op" data-action="operator" data-value="×">×</button>
+
+        <!-- Row 3 -->
+        <button class="key key-num" data-action="number" data-value="4">4</button>
+        <button class="key key-num" data-action="number" data-value="5">5</button>
+        <button class="key key-num" data-action="number" data-value="6">6</button>
+        <button class="key key-op" data-action="operator" data-value="−">−</button>
+
+        <!-- Row 4 -->
+        <button class="key key-num" data-action="number" data-value="1">1</button>
+        <button class="key key-num" data-action="number" data-value="2">2</button>
+        <button class="key key-num" data-action="number" data-value="3">3</button>
+        <button class="key key-op" data-action="operator" data-value="+">+</button>
+
+        <!-- Row 5 -->
+        <button class="key key-num key-zero" data-action="number" data-value="0">0</button>
+        <button class="key key-num" data-action="decimal">.</button>
+        <button class="key key-eq" data-action="equals">=</button>
+      </div>
+
+      <!-- History Panel -->
+      <div class="history-panel" id="historyPanel">
+        <div class="history-header">
+          <span>History</span>
+          <button class="history-clear" id="clearHistory">Clear</button>
+        </div>
+        <ul class="history-list" id="historyList">
+          <li class="history-empty">No calculations yet</li>
+        </ul>
+      </div>
+      <button class="history-toggle" id="historyToggle" title="Toggle History">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 8v4l3 3"/><circle cx="12" cy="12" r="9"/>
+        </svg>
+      </button>
+    </div>
+
+    <footer class="app-footer">
+      <span>Keyboard supported · <kbd>Enter</kbd> = · <kbd>Esc</kbd> clear</span>
+    </footer>
+  </div>
+
+  <script src="js/calculator.js"></script>
+</body>
+</html>
